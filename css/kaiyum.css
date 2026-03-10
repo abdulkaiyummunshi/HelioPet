@@ -1,0 +1,171 @@
+
+.css-pdld14 {
+    line-height: 1em !important;
+}
+@media (max-width: 768px){
+    .css-18ayxda{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .css-y8uecl .MuiOutlinedInput-root.MuiInputBase-sizeSmall {
+        padding-left: 3px !important;
+    }
+    .MuiAutocomplete-hasPopupIcon.css-y8uecl .MuiOutlinedInput-root{
+        padding-right: 15px !important;
+    }
+    .css-lfa68k {
+        text-align: center;
+    }
+    .css-pedg2t {
+        margin-left: 10px !important;
+    }
+}
+.css-1uhkb2 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.css-ukickz {
+    margin-bottom: 0px !important;
+}
+.css-zsajsa {
+    right: 6px !important;
+}
+.css-gna9mu {
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+}
+.css-kbq71j{
+    width: 100% !important;
+}
+.css-1lhg0sk {
+    margin-left: 10px !important;
+}
+ .mb_mibitcoin_casa .tk_yellow span {
+     height: 26px;
+    width: 26px;
+    border-radius: 50%;
+    display: inline-block;
+     background-color: yellow;
+ }
+ .mb_mibitcoin_casa .tk_yellow span i {
+      display: none; }
+.css-et5q3z {
+    top          : 0px !important;
+    border-radius: 0px 0px 10px 10px !important;
+}
+.css-1wfcjvv {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+    bottom: 0px;
+}
+
+.MuiGrid-root.MuiGrid-container.MuiGrid-direction-xs-row.css-iv3pi7{
+    justify-content: center;
+    gap: 120px;
+}
+.css-1m6uqfu{
+    width: 100% !important;
+    height: fit-content !important;
+    padding: 10px 0px !important;
+}
+.MuiPaper-root.MuiPaper-outlined.MuiPaper-rounded.MuiCard-root.css-208sy0 {
+    box-shadow: none !important;
+}
+.css-177xvbk{
+    gap: none !important;
+}
+.css-12qq0qi {
+    width: 250px;
+}
+.css-1116vy {
+    display: flex;
+    justify-content: flex-start;
+}
+.css-1klpoq2 {
+    display: flex;
+    justify-content: space-between;
+}
+.tk_table_area{
+    width: 100% !important;
+}
+.css-1986rc6{
+    width: 100% !important;
+}
+.css-13a5jsg{
+    justify-content: left;
+}
+.css-1wfcjvv{
+    width: 100% !important;
+}
+.css-1cxsq4j{
+    a{
+        text-decoration: none !important;
+    }
+}
+.css-1f3fl5q {
+    color: #fff !important;
+}
+.css-1snvoiv{
+    position: absolute !important;
+    bottom: 20px !important;
+    right: 20px !important;
+}
+
+
+.css-1izs40r {
+    width: 100% !important;
+}
+.css-1ywjf2y {
+    padding: 24px 24px 70px 24px !important;
+}
+.css-pv6h7e{
+    padding-bottom: 50px !important;
+}
+.css-j5005a .css-pv6h7e {
+    padding-bottom: 70px !important;
+}
+/* .css-9dvyo4{
+    margin-top: 20px !important;
+} */
+.css-13a5jsg {
+    padding-left: 35px !important;
+    justify-content: left !important;
+}
+/* .css-177xvbk {
+    justify-content: center !important;
+} */
+
+.tk_settings_profile{
+        padding      : 30px;
+    border-radius: 12px;
+    /* box-shadow   : 0 1px 2px 0 rgba(0, 0, 0, .05); */
+    border       : 1px solid #e5e5e5;
+    box-shadow: 0px 2px 1px -1px rgba(0, 0, 0, 0.2),
+0px 1px 1px 0px rgba(0, 0, 0, 0.14),
+0px 1px 3px 0px rgba(0, 0, 0, 0.12);
+    background   : #fff;
+    width        : 100%;
+}
+.tk_settings_profile_input{
+    margin-top: 20px;
+}
+.tk_profile_delete{
+    margin-top: 20px;
+}
+.tk_settings_profile_button{
+    margin-top: 20px;
+}
+.tk_profile_delete_warning{
+    margin-bottom: 20px;
+}
+.tk_settings_profile_area .css-rjkyii {
+    @media (min-width: 1200px){
+        margin-left: -0.875rem !important;
+    }
+}
